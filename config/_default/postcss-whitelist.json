@@ -1,7 +1,7 @@
 {
-  "htmlElements": {
-    "tags": [],
-    "classes": ["copy-to-clipboard"],
-    "ids": []
-  }
+	"htmlElements": {
+		"tags": [],
+		"classes": ["copy-to-clipboard", "tooltipped", "tooltipped-e", "tooltipped-n", "tooltipped-ne", "tooltipped-nw", "tooltipped-s", "tooltipped-se", "tooltipped-sw", "tooltipped-w"],
+		"ids": []
+	}
 }
