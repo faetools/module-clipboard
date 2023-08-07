@@ -1,0 +1,6 @@
+title: Example Clipboard Site
+module:
+  imports:
+    - path: github.com/faetools/module-clipboard
+build:
+  writeStats: true

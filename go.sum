@@ -1,0 +1,6 @@
+github.com/faetools/module-css-bundler v0.0.0-20230806160733-3f0ebec196fd h1:ZAbVPuOYk+y98nh51SR4M6IcJbFBtbQRZHjIc80YGHE=
+github.com/faetools/module-css-bundler v0.0.0-20230806160733-3f0ebec196fd/go.mod h1:OHlXHDVSwAnDaIvg8L4EFzMBk6TC8tO7E0AJW7tHyEs=
+github.com/faetools/module-hljs-atom-one-dark-reasonable v0.0.0-20230806232201-734b90bf11ed h1:k3ETzsmWQjwOyMF2+FSBfljQaFq/jTy2GNDvsYQtsvc=
+github.com/faetools/module-hljs-atom-one-dark-reasonable v0.0.0-20230806232201-734b90bf11ed/go.mod h1:+tX9QRpFdCVisTETm9RG49Jn/QRdPZOuueVesGdmlyY=
+github.com/faetools/module-js-bundler v0.0.0-20230806223934-30fe84480377 h1:M9av8USJmfZoHew5r5GX9A6G8qPXoVonaB9+OEd8fws=
+github.com/faetools/module-js-bundler v0.0.0-20230806223934-30fe84480377/go.mod h1:EvQV79t+yk0uflO/Mp622FFN13k3yenpgPoGvBzaYBM=
