@@ -19,7 +19,6 @@ jQuery(document).ready(function () {
 					e.clearSelection();
 					inPre = $(e.trigger).parent().prop('tagName') == 'PRE';
 					$(e.trigger).attr('aria-label', 'Copied to clipboard!').addClass('tooltipped tooltipped-' + (inPre ? 'w' : 's'));
-					console.log('copied to clipboard: ' + text);
 				});
 
 				clip.on('error', function (e) {
