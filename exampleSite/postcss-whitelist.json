@@ -1,7 +1,9 @@
 {
   "htmlElements": {
     "tags": [],
-    "classes": [],
+    "classes": [
+      "copy-to-clipboard"
+    ],
     "ids": []
   }
 }
