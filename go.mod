@@ -1,9 +1,9 @@
 module github.com/faetools/module-clipboard
 
-go 1.21.3
+go 1.21.1
 
 require (
-	github.com/faetools/module-css-bundler v0.0.0-20231027154931-f3641bf38408 // indirect
-	github.com/faetools/module-jquery v0.0.0-20231027154918-881d9e2e1085 // indirect
-	github.com/faetools/module-js-bundler v0.0.0-20231027154908-0435b3467a1c // indirect
+	github.com/faetools/module-css-bundler v0.0.0-20231031001203-879352a4e6fa // indirect
+	github.com/faetools/module-jquery v0.0.0-20231031001143-de22ed240092 // indirect
+	github.com/faetools/module-js-bundler v0.0.0-20231031001131-5b010b1b241b // indirect
 )

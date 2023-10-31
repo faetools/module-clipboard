@@ -6,5 +6,5 @@ replace github.com/faetools/module-clipboard => ../
 
 require (
 	github.com/faetools/module-clipboard v0.0.0-20230807000619-4313481e3e7b // indirect
-	github.com/faetools/module-jquery v0.0.0-20231027154918-881d9e2e1085 // indirect
+	github.com/faetools/module-jquery v0.0.0-20231031001143-de22ed240092 // indirect
 )
