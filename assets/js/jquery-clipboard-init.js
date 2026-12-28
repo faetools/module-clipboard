@@ -23,7 +23,7 @@ jQuery(document).ready(function () {
 
 				clip.on('error', function (e) {
 					inPre = $(e.trigger).parent().prop('tagName') == 'PRE';
-					$(e.trigger).attr('aria-label', fallbackMessage(e.action)).addClass('tooltipped tooltipped-' + (inPre ? 'w' : 's'));
+					$(e.trigger).attr('aria-label', 'Copying failed').addClass('tooltipped tooltipped-' + (inPre ? 'w' : 's'));
 					$(document).one('copy', function () {
 						$(e.trigger).attr('aria-label', 'Copied to clipboard!').addClass('tooltipped tooltipped-' + (inPre ? 'w' : 's'));
 					});

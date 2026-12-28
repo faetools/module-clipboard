@@ -2,3 +2,22 @@
 # module-clipboard
 
 ![Template Coverage](https://img.shields.io/badge/template_coverage-100%25-brightgreen)
+
+<h3 align="center">A copy button on every piece of code</h3>
+
+A Hugo module that puts a button on the code of a site's pages, in blocks and within text, which copies it to the visitor's clipboard. It uses [clipboard.js](https://clipboardjs.com) 2.0.11 and [jQuery](https://github.com/faetools/module-jquery), which come along, and styles the code and the button.
+
+## Usage
+
+Import the module in the site's configuration:
+
+```yaml
+module:
+  imports:
+    - path: github.com/faetools/module-clipboard
+```
+
+and have the pages render `head/css` of [module-css-bundler](https://github.com/faetools/module-css-bundler) and `footer/js` of [module-js-bundler](https://github.com/faetools/module-js-bundler), as the [example site](exampleSite/layouts/_default/baseof.html) does. The buttons then appear by themselves.
+
+- Code of up to five characters gets no button.
+- A `$ ` at the start of a line is left out of what is copied, so that a visitor can paste a command as it is.
