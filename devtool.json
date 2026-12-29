@@ -1,7 +1,7 @@
 {
 	"description": "Hugo module that puts a button on code, to copy it to the clipboard.",
 	"coverage": 100,
-	"devtoolVersion": "v0.0.0-20261227144107-0c6fdc41e34b",
+	"devtoolVersion": "v0.0.0-20261229175636-f76dfc8bb70b",
 	"kind": "hugo",
 	"reviewed": "2026-12-27T17:57:09Z",
 	"private": true,
